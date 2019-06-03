@@ -1,0 +1,2 @@
+* [cespare/xxhash](https://github.com/cespare/xxhash): It makes Goproxy able to get file digest efficiently.
+* [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for Goproxy can work properly.
