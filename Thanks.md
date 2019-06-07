@@ -1,2 +1,2 @@
-* [minio/minio-go](https://github.com/minio/minio-go): It makes Goproxy able to connect to all the Amazon S3 compatible object storage services.
+* [minio/minio-go](https://github.com/minio/minio-go): It makes Goproxy able to connect to all the Amazon S3 compatible object storage services easily.
 * [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for Goproxy can work properly.
